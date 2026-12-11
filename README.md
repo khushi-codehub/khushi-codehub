@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Khushi Kumari 👋
 
-<!--
-**khushi-codehub/khushi-codehub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+>> B.Tech Computer Science Engineering Student (2027)
 
-Here are some ideas to get you started:
+>> Aspiring Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+>> Currently learning HTML, CSS, JavaScript and React.
+
+>> Interested in Web Development and building real-world projects.
+
+>> Katihar, Bihar, India
+
+### Connect with me
+- LinkedIn: [Khushi Kumari](https://www.linkedin.com/in/khushi-kumari-90340134)
+- Email: icckhushi432@gmail.com
+
+### Goals
+- Improve my programming skills.
+- Build real-world projects.
+- Learn new technologies.
